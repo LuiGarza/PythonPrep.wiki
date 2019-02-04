@@ -57,6 +57,7 @@ Use google and any resources you wish to get through it all.
 > Print the string “*” for each iteration caused by the range.
 
 > Your result should look something like this. 
+![](https://github.com/LuiGarza/PythonPrep/blob/master/Screen%20Shot%202019-02-04%20at%204.53.00%20PM.png)
 
 
 If you are having trouble use print statements to debug/ troubleshoot your code. Is your code doing what you think it's doing? Is it running? Verify all these questions.
