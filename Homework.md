@@ -55,48 +55,51 @@ Use google and any resources you wish to get through it all.
 > Look up that python range function. 
 7. Inside of the nested loop, the range one. 
 > Print the string “*” for each iteration caused by the range.
+
 > Your result should look something like this. 
+>> ![](https://github.com/LuiGarza/PythonPrep/blob/master/Screen%20Shot%202019-02-04%20at%204.53.00%20PM.png)
 
-![](https://github.com/LuiGarza/PythonPrep/blob/master/Screen%20Shot%202019-02-04%20at%204.53.00%20PM.png)
+_If you are having trouble use print statements to debug/ troubleshoot your code. Is your code doing what you think it's doing? Is it running? Verify all these questions._
 
+8. **Commit and push your changes. **
 
-If you are having trouble use print statements to debug/ troubleshoot your code. Is your code doing what you think it's doing? Is it running? Verify all these questions.
+#### Challenge 
+Change the code so that it prints each nested loop iteration in a single line.
+>If the range call says 5 make sure the code prints “*” 5 times in the same line.
 
-Commit and push your changes. 
-Challenge - Change the code so that it prints each nested loop iteration in a single line.
-If the range call says 5 make sure the code prints “*” 5 times in the same line.
 You are done when it looks like this. 
-
+>> ![](https://github.com/LuiGarza/PythonPrep/blob/master/Screen%20Shot%202019-02-04%20at%205.04.01%20PM.png)
 
 ## Dictionaries (Called Hashes in other languages)
-Create a new file dictloop.py
-Comment on the 3rd line “Dictionary script fun”
-Add this new file to git, commit your code and push it your repo.
-You should now have three different files on your git repository.
-Create a dictionary named Fruits
-Populate your dictionary with the following key and value pairs:
-“Strawberry”: 2
+1. Create a new file dictloop.py
+2. Comment on the 3rd line “Dictionary script fun”
+3. Add this new file to git, commit your code and push it your repo.
+4. You should now have three different files on your git repository.
+5. Create a dictionary named Fruits
+6. Populate your dictionary with the following key and value pairs:
+`“Strawberry”: 2
 “Blueberry”: 3
-“Kiwi” : 4
-Write a function which calls the Blueberry key of this dictionary and returns its value.
-Git Add your file, Commit your code and push it.
-Write a new function which prompts the user to enter a string parameter.
-The function takes the user input and attempts to get the value for this key from the fruits variable.
-Success criteria. 
-Python console runs and imports your file.
-Prompts the user for input
-When typing in any of the three fruits it returns the corresponding number.
-Scope Creep
-The customers don’t know what the numbers mean. They would like to more human friendly information.
-Before returning the number add:
-The word “dollars” after the number.
-The name of the fruit at the beginning of the string
-The function should now return
-Strawberry 2 dollars
-Blueberry 3 dollars
-Kiwi 4 dollars
-Great Job! You made it through scope changes!
-Commit your code and push it up.
+“Kiwi” : 4`
+7. Write a function which calls the Blueberry key of this dictionary and returns its value.
+8. **Git Add your file, Commit your code and push it.**
+9. Write a new function which prompts the user to enter a string parameter.
+10. The function takes the user input and attempts to get the value for this key from the fruits variable.
+#### Success criteria. 
+> 1. Python console runs and imports your file.
+> 2. Prompts the user for input
+> 3. When typing in any of the three fruits it returns the corresponding number.
+> #### Scope Creep
+> The customers don’t know what the numbers mean. They would like to more human friendly information.
+>> Before returning the number add:
+>> 1. The word “dollars” after the number.
+>> 2. The name of the fruit at the beginning of the string
+>> 3. The function should now return the following values:
+>>> `Strawberry 2 dollars`
+>>> `Blueberry 3 dollars`
+>>> `Kiwi 4 dollars`
+>> **Great Job! You made it through scope changes!**
+
+12. **Commit your code and push it up.**
 
 Congrats! Make sure to practice nested loops as in the exercise above the challenge portion is very important.
 
