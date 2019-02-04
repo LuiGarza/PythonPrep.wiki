@@ -55,8 +55,8 @@ Use google and any resources you wish to get through it all.
 > Look up that python range function. 
 7. Inside of the nested loop, the range one. 
 > Print the string “*” for each iteration caused by the range.
-
 > Your result should look something like this. 
+
 ![](https://github.com/LuiGarza/PythonPrep/blob/master/Screen%20Shot%202019-02-04%20at%204.53.00%20PM.png)
 
 
