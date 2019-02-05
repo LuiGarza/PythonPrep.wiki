@@ -85,8 +85,8 @@ You are done when it looks like this.
 9. Write a new function which prompts the user to enter a string parameter.
 10. The function takes the user input and attempts to get the value for this key from the fruits variable.
 #### Success criteria. 
-> 1. Python console runs and imports your file.
-> 2. Prompts the user for input
+> 1. Python console runs your file.
+> 2. Script Prompts the user for input.
 > 3. When typing in any of the three fruits it returns the corresponding number.
 > #### Scope Creep
 > The customers don’t know what the numbers mean. They would like to more human friendly information.
@@ -102,4 +102,6 @@ You are done when it looks like this.
 12. **Commit your code and push it up.**
 
 Congrats! Make sure to practice nested loops as in the exercise above the challenge portion is very important.
+
+#### Please contact me about your completed project so I can review your work and move forward with the next steps.
 
