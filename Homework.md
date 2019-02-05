@@ -9,6 +9,8 @@ Version control is huge and you should have a basic understanding of how it work
 
 Use google and any resources you wish to get through it all. 
 
+#### Please contact me with any questions may have if steps appear vague or confusing. Thanks!
+
 ## Basics - Terminal, Files and Version control:
 1. Go to github.com and create an account. (This website)
 2. Create a free public project.
