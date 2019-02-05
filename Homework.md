@@ -23,7 +23,7 @@ Use google and any resources you wish to get through it all.
 
 6. Create a function which prints “hello world!” when called.
 > No this is not the same as step 5, it's a different take. 
->> A function when called returns your string value.
+>> When this function is **called** its job is to return a string value.
 7. Start a python console & import your file.
 8. Make the code from the python file run. 
 9. Print that “hello world!” by calling the function you made.
