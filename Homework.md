@@ -32,7 +32,7 @@ Use google and any resources you wish to get through it all.
 ## Lists (called Arrays in other languages)
 1. Create a new file listloop.py 
 2. Comment on the 3rd line “List script fun”
-3. Add this new file to git, commit your code and push it your repo.
+3. **Add this new file to git, commit your code and push it your repo.**
 4. Create a list named numbers.
 5. Populate the following string values into the list in the same order
 `“One”,”two”,”four”,”ten”,”tree”,”six”,”five”`
@@ -42,12 +42,12 @@ Use google and any resources you wish to get through it all.
 > 3. Adds the string “zero” at the beginning the list.
 > 4. Corrects the spelling of the string “Tree”. 
 > 5. Removes and replaces the list item in the same location with the correct string spelling of “three”.
-7. Commit your code and push it.
+7. **Commit your code and push it.**
 
 ## Else If Statements and For Loops.
 1. Continue with your last file.
 2. Write a loop to iterate through the list and convert each string to its corresponding integer value. (“one” -> 1)
-3. Commit and push your changes. 
+3. **Commit and push your changes. **
 4. Make a new function that iterates through the new list [0,1,2,4,3,5]
 5. Loop through the numbers list.
 > For each item(x) in numbers
@@ -73,7 +73,7 @@ You are done when it looks like this.
 ## Dictionaries (Called Hashes in other languages)
 1. Create a new file dictloop.py
 2. Comment on the 3rd line “Dictionary script fun”
-3. Add this new file to git, commit your code and push it your repo.
+3. **Add this new file to git, commit your code and push it your repo.**
 4. You should now have three different files on your git repository.
 5. Create a dictionary named Fruits
 6. Populate your dictionary with the following key and value pairs:
