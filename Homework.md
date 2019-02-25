@@ -1,4 +1,4 @@
-# Welcome
+# Basic skill refresher
 You will be working with python so make sure you are able to run python on your computer. We use Linux and our terminal prompt intensely at Earthwave Technologies so make sure you are familiar with it. First off take a moment to visit https://opentechschool.github.io/python-beginners/en/getting_started.html
 
 Make sure to look through https://www.python.org/ you can find python documentation and other useful information here.
