@@ -1,5 +1,7 @@
 # Welcome
-We offer this quick preparation list to help screen our candidates for the Full Stack Engineer Position. You may find this very easy or very challenging. We have hired people at different skill levels and we are committed to mentor those who join our team. You are not required to do these exercises or turn them in to anyone. We simply want to make sure that everyone who comes in for a technical skill test is prepared and doesn't have a difficult time. If you are experienced feel free to skim or disregard these exercises I trust you know where you stand. For those in the apprenticeship or entry level position you may find this extremely useful. 
+We offer this quick preparation list to help screen our candidates for the Full Stack Engineer Position. You may find this very easy or very challenging. We have hired people at different skill levels and we are committed to mentor those who join our team. You are not required to do these exercises or turn them in to anyone. We simply want to make sure that everyone who comes in for a technical skill test is prepared and doesn't have a difficult time. 
+
+If you are experienced feel free to skim or disregard these exercises I trust you know where you stand. For those in the apprenticeship or entry level position you may find this extremely useful. 
 
 #### We want you you to succeed.
 
