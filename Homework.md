@@ -3,7 +3,7 @@ We offer this quick preparation list to help screen our candidates for the Full 
 
 If you are experienced feel free to skim or disregard these exercises I trust you know where you stand. For those in the apprenticeship or entry level position you may find this extremely useful. 
 
-#### We want you you to succeed.
+#### We want you to succeed.
 
 
 ***
